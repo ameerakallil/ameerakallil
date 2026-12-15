@@ -4,7 +4,7 @@
 
 B.Tech in Information Technology | Post Graduate Program in Data Analytics & Data Science with Generative AI
 
-I work at the intersection of data, technology and business problem-solving, with an interest in transforming raw data into meaningful insights and building analytical solutions that support better business decisions.
+I am a Data Analytics and Data Science professional with a B.Tech in Information Technology and a Post Graduate qualification in Data Analytics & Data Science with Generative AI. I combine programming, statistical analysis, business intelligence and machine learning to develop data-driven solutions, uncover actionable insights and solve real-world business problems.
 
 ### Technical Skills
 
