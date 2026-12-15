@@ -5,7 +5,7 @@
 
 <div align="center">
 
-# Ameera Kallil
+# Ameera A
 
 ### Data Analytics | Business Intelligence | Data Science | Applied AI
 
