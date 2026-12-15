@@ -191,9 +191,6 @@ I welcome opportunities to collaborate on data-driven projects, contribute to an
 <a href="https://www.linkedin.com/in/ameerakallil/">
 <img src="https://img.shields.io/badge/LinkedIn-Ameera_Kallil-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
-<a href="mailto:">
-<img src="https://img.shields.io/badge/Email-Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 </p>
 
 <div align="center">
